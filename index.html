@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6f7f4">
+    <meta name="description" content="Koleksi foto dan video untuk digunakan di web utama.">
+    <title>Galeri Media</title>
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./media-list.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="./">
+          <span class="brand-mark" aria-hidden="true">▧</span>
+          <span>galeri<span class="brand-light">media</span></span>
+        </a>
+        <span class="topbar-note">Foto &amp; video</span>
+      </header>
+
+      <section class="intro">
+        <span class="eyebrow">KOLEKSI MEDIA</span>
+        <h1>Media untuk web utama.</h1>
+        <p>File media tersimpan terpisah. Salin tautan file yang ingin dipakai di web Anda.</p>
+      </section>
+
+      <section class="library" aria-labelledby="gallery-title">
+        <div class="library-heading">
+          <div>
+            <h2 id="gallery-title">Semua media</h2>
+            <span class="count" id="media-count"></span>
+          </div>
+          <div class="filter-group" role="group" aria-label="Filter media">
+            <button class="filter-button active" type="button" data-filter="all">Semua</button>
+            <button class="filter-button" type="button" data-filter="image">Foto</button>
+            <button class="filter-button" type="button" data-filter="video">Video</button>
+          </div>
+        </div>
+        <div class="media-grid" id="media-grid"></div>
+        <div class="empty-state hidden" id="empty-state">
+          <span class="empty-icon" aria-hidden="true">▧</span>
+          <h3>Belum ada media</h3>
+          <p>Tambahkan file ke folder <code>media/</code>, lalu daftarkan di <code>media-list.js</code>.</p>
+        </div>
+      </section>
+
+      <aside class="how-to">
+        <span class="how-to-icon" aria-hidden="true">↗</span>
+        <p><strong>Menambahkan file:</strong> taruh foto atau video di folder <code>media/</code>, tambahkan namanya di <code>media-list.js</code>, lalu unggah perubahan ke GitHub.</p>
+      </aside>
+      <footer class="footer">Tautan file dapat digunakan langsung di web utama.</footer>
+    </main>
+    <div class="toast hidden" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
