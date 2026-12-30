@@ -34,4 +34,5 @@ window.MEDIA_FILES = [
   { name: "Animasi GIF", path: "media/gif.gif", type: "image" },
   { name: "Logo", path: "media/logo.png", type: "image" },
   { name: "Logo", path: "media/gif (1).gif", type: "image" },
+  { name: "Logo", path: "media/motion-optimized.webp", type: "image" },
 ];
